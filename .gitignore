@@ -1,0 +1,32 @@
+# Python files to ignore
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Jupyter Notebook checkpoint files
+.ipynb_checkpoints/
+.vscode/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+
+# IDE files (IntelliJ/PyCharm/WebStorm)
+# The .idea folder itself has some necessary files, so we ignore only the volatile ones
+.idea/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.local/
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/jsLibraryMappings.xml
